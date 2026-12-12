@@ -1,0 +1,1 @@
+import{Ha as e,Io as t,ha as n,io as r}from"./index-Dbstx4N7.js";async function i(){if(!await e())return{kind:`signed_out`};let n=await t();return n===!1?{kind:`unknown`}:await a(n)?{kind:`signed_in`,me:n}:{kind:`signed_out`}}async function a(e){return n(e.user)?!0:r.isOnGamePortal()&&await r.getUserProfile()!==null}export{i as n,a as t};
