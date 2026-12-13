@@ -1,14 +1,7 @@
 {
-  "name": "زحف",
-  "short_name": "زحف",
-  "lang": "ar",
-  "dir": "rtl",
-  "start_url": "/zahf/",
-  "scope": "/zahf/",
-  "display": "standalone",
-  "orientation": "portrait",
-  "background_color": "#16211c",
-  "theme_color": "#16211c",
+  "name": "زحف", "short_name": "زحف", "lang": "ar", "dir": "rtl",
+  "start_url": "/zahf/", "scope": "/zahf/", "display": "standalone", "orientation": "portrait",
+  "background_color": "#16211c", "theme_color": "#16211c",
   "icons": [
     { "src": "/zahf/zahf-icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
     { "src": "/zahf/crest.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
