@@ -1,0 +1,21 @@
+زحف (zahf)
+==========
+
+This game is a modified version of OpenFront.
+
+  Original project: OpenFront — https://github.com/openfrontio/OpenFrontIO
+  Upstream commit this fork is based on:
+  a29e33d6bc88c93630e61ea690dd228e49441f2c
+
+© OpenFront and Contributors. The original code is licensed under the GNU
+Affero General Public License v3.0 (see LICENSE), with the additional terms
+recorded in LICENSING.md. Art and map assets from the upstream /resources
+directory are CC BY-SA 4.0 (see LICENSE-ASSETS).
+
+This fork keeps those licences and that attribution. Our modifications —
+Arabic right-to-left interface work, the single-player boot, the palette, the
+HUD changes and the country dossier — are released under the same AGPL-3.0
+terms, as the licence requires.
+
+"زحف" is our own name. This project is not affiliated with, endorsed by, or
+sponsored by OpenFront or OpenFront Inc.
