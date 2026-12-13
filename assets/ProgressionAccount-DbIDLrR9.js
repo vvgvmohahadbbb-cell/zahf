@@ -1,0 +1,1 @@
+import{Ro as e,Wa as t,_a as n,oo as r}from"./index-Bug7sl4x.js";async function i(){if(!await t())return{kind:`signed_out`};let n=await e();return n===!1?{kind:`unknown`}:await a(n)?{kind:`signed_in`,me:n}:{kind:`signed_out`}}async function a(e){return n(e.user)?!0:r.isOnGamePortal()&&await r.getUserProfile()!==null}export{i as n,a as t};
